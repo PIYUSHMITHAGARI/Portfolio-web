@@ -1,0 +1,41 @@
+.resume-section {
+    background: #0f172a;
+    text-align: center;
+}
+
+.resume-container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.resume-title {
+    color: #38bdf8;
+    font-size: 2.5rem;
+}
+
+.resume-description {
+    color: #94a3b8;
+    margin: 20px 0 40px;
+}
+
+.resume-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    margin-bottom: 40px;
+    gap: 20px;
+}
+
+.resume-card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.resume-btn {
+    display: inline-block;
+    background: #38bdf8;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-weight: 600;
+}

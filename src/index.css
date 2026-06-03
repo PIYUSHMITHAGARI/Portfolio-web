@@ -1,0 +1,116 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Body */
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #0f172a;
+    color: #ffffff;
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+/* Root */
+#root {
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Lists */
+ul {
+    list-style: none;
+}
+
+/* Buttons */
+button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+}
+
+/* Inputs */
+input,
+textarea {
+    font-family: inherit;
+    outline: none;
+}
+
+/* Common Section Styling */
+section {
+    padding: 100px 10%;
+}
+
+/* Common Container */
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Section Titles */
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    color: #38bdf8;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #94a3b8;
+    margin-bottom: 50px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #38bdf8;
+    border-radius: 10px;
+}
+
+/* Selection Color */
+::selection {
+    background: #38bdf8;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    section {
+        padding: 80px 20px;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+}
